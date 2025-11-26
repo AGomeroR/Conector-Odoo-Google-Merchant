@@ -1,0 +1,14 @@
+services:
+  google-merchant-sync:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: subida_google_merchant:latest
+    container_name: subida_google_merchant
+    env_file:
+      - .env
+    volumes:
+      # Mount the Google credentials file from host to container
+      - ${GOOGLE_CREDENTIALS_FILE}:${GOOGLE_CREDENTIALS_FILE}:ro
+    network_mode: bridge
+    restart: "no"

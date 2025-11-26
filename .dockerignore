@@ -1,0 +1,13 @@
+venv/
+.git/
+.gitignore
+.claude/
+.env
+*.md
+Workflow/
+create_requirements_excel.py
+smooth-answer-*.json
+__pycache__/
+*.pyc
+docker-compose.yml
+Dockerfile
